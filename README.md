@@ -2,7 +2,7 @@
 
 这里是 **KrzACG（官方中文简称：K站）** 在 GitHub 的唯一官方主页，用于公示最新可用域名、实时运行状态监控入口及防假冒安全提示。本账号与仓库不含任何违规资源或下载文件。
 
-> **安全提醒**：近期搜索引擎中出现大量照搬 KrzACG[K站] 标题的假冒跳转页（多为随机字母数字后缀的陌生 `sites.google.com` 链接），在手机端常存在恶意广告或钓鱼跳转风险。请核对浏览器地址栏域名，遇到可疑搜索链接直接跳过。
+> **防骗安全提醒**：近期搜索引擎中出现不少盗用 KrzACG[K站] 标题的仿冒诈骗页面（多为陌生 `sites.google.com` 链接），在手机端点击后会跳转到钓鱼站、恶意广告或虚假下载页。请核对浏览器地址栏域名，遇到可疑搜索链接直接跳过，切勿下载不明安装包或输入账号信息。
 
 ## 官方核心入口
 
@@ -18,6 +18,7 @@
 
 ## 官方多平台防走丢入口
 
+- Google Sites 官方发布页：https://sites.google.com/view/krzacg
 - Linktree 官方导航：https://linktr.ee/kangrz
 - Beacons 官方聚合页：https://beacons.ai/krzacg
 - VLink 备用聚合入口：https://vlink.cc/krzacg
